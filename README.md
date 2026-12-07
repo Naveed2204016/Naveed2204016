@@ -134,7 +134,7 @@ As engineers and researchers, we must not remain silent in the face of oppressio
 
 <br>
 
-<p align="center">
+<p>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=naveed2204016&theme=github_dark" />
 </p>
 
