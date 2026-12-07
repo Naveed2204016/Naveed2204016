@@ -1,3 +1,4 @@
+
 <h1 align="center">Hi 👋, I'm Naveed Wazed Khan</h1>
 
 <h3 align="center">
@@ -14,6 +15,7 @@ Competitive Programmer • AI Enthusiast
 <p>
 🌱 Currently exploring <b>Deep Learning</b>, <b>RAG Systems</b> and <b>Backend Development</b><br>
 💻 Passionate about <b>Competitive Programming</b>, <b>LLMs</b> and scalable AI applications<br>
+🔬 Interested in <b>Computer Vision</b>, <b>LLM Inference</b>, <b>Serving & Infrastructure Research</b><br>
 📫 Reach me at <b>khan10naveed@gmail.com</b>
 </p>
 
@@ -24,7 +26,7 @@ Competitive Programmer • AI Enthusiast
   <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="32"/>
 </a>
 
-<a href="https://fb.com/naveed wazed khan">
+<a href="https://www.facebook.com/naveed%20wazed%20khan">
   <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" width="32"/>
 </a>
 
@@ -80,17 +82,25 @@ Competitive Programmer • AI Enthusiast
 
 <img src="https://img.shields.io/static/v1?&message=LangChain&color=121D33&logo=chainlink&logoColor=FFFFFF&label="/>
 
+<img src="https://img.shields.io/static/v1?&message=FAISS&color=0467DF&logo=meta&logoColor=FFFFFF&label="/>
+
 <img src="https://img.shields.io/static/v1?&message=RAG&color=6E40C9&logo=openai&logoColor=FFFFFF&label="/>
 </p>
 
 <p>
 <b>Backend / Database / Web</b><br>
 
+<img src="https://img.shields.io/static/v1?&message=FastAPI&color=009688&logo=fastapi&logoColor=FFFFFF&label="/>
+
 <img src="https://img.shields.io/static/v1?&message=Express.js&color=000000&logo=express&logoColor=FFFFFF&label="/>
+
+<img src="https://img.shields.io/static/v1?&message=React&color=61DAFB&logo=react&logoColor=000000&label="/>
 
 <img src="https://img.shields.io/static/v1?&message=MongoDB&color=47A248&logo=mongodb&logoColor=FFFFFF&label="/>
 
 <img src="https://img.shields.io/static/v1?&message=MySQL&color=4479A1&logo=mysql&logoColor=FFFFFF&label="/>
+
+<img src="https://img.shields.io/static/v1?&message=Supabase&color=3FCF8E&logo=supabase&logoColor=FFFFFF&label="/>
 
 <img src="https://img.shields.io/static/v1?&message=HTML5&color=E34F26&logo=html5&logoColor=FFFFFF&label="/>
 
@@ -115,9 +125,11 @@ Competitive Programmer • AI Enthusiast
 
 <ul>
 <li>Competitive Programming & Problem Solving</li>
+<li>Computer Vision</li>
 <li>Large Language Models (LLMs)</li>
+<li>LLM Inference & Serving Infrastructure</li>
 <li>Retrieval-Augmented Generation (RAG)</li>
-<li>Backend Engineering</li>
+<li>Distributed Systems</li>
 <li>Deep Learning & AI Research</li>
 </ul>
 
@@ -126,7 +138,7 @@ Competitive Programmer • AI Enthusiast
 <h3>🇵🇸 A Note That Matters</h3>
 
 <p>
-I stand in solidarity with the people of <b>Palestine</b>.  
+I stand in solidarity with the people of <b>Palestine</b>.
 As engineers and researchers, we must not remain silent in the face of oppression and genocide.
 <br><br>
 <b>Free Palestine 🇵🇸</b>
@@ -134,10 +146,12 @@ As engineers and researchers, we must not remain silent in the face of oppressio
 
 <br>
 
+<h3>📊 GitHub Statistics</h3>
+
 <p>
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=naveed2204016&theme=github_dark" />
 </p>
 
 <p>
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=naveed2204016&" alt="naveed2204016" />
+<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=naveed2204016" alt="naveed2204016" />
 </p>
